@@ -5,7 +5,7 @@
 
 A complete employee management application built with **PHP 8**, **MySQL (PDO)** and **Bootstrap 5**. It demonstrates the full create, read, update and delete lifecycle with server-side validation, prepared statements, CSRF protection and a responsive user interface.
 
-> **Live application:** _added after deployment_
+> **Live application:** <https://php-employee-crud.onrender.com>
 >
 > **Repository:** <https://github.com/javionhenry145-ctrl/php-employee-crud>
 
@@ -91,7 +91,7 @@ php-employee-crud/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/php-employee-crud.git
+git clone https://github.com/javionhenry145-ctrl/php-employee-crud.git
 cd php-employee-crud
 ```
 
@@ -214,7 +214,7 @@ Environment variables to set on the host:
 ```dotenv
 APP_ENV=production
 APP_DEBUG=false
-APP_URL=https://your-app.onrender.com
+APP_URL=https://php-employee-crud.onrender.com
 APP_TIMEZONE=America/Grenada
 DB_HOST=your-aiven-host.aivencloud.com
 DB_PORT=your-aiven-port
@@ -250,6 +250,8 @@ The project was developed with feature branches and pull requests:
 | `feature/database-export` | Schema, seed data and SQL export | [#3](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/3) |
 | `feature/deployment` | Docker, Render blueprint and deployment docs | [#4](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/4) |
 | `ci/github-actions` | PHP lint and validation workflow | [#5](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/5) |
+| `docs/repository-links` | CI badge, repository links and PR index | [#6](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/6) |
+| `docs/live-url` | Record the live Render URL in the README | [#7](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/7) |
 
 Each feature branch was merged into `main` through a reviewed pull request.
 
