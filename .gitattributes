@@ -1,0 +1,17 @@
+* text=auto eol=lf
+
+*.php text
+*.md text
+*.sql text
+*.yml text
+*.yaml text
+*.json text
+*.css text
+*.svg text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary

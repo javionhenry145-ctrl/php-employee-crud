@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+!.env.docker
+vendor/
+node_modules/
+*.log
+logs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.sqlite
+*.sqlite3
