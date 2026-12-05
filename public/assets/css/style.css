@@ -1,0 +1,187 @@
+:root {
+    --app-navy: #0f172a;
+    --app-teal: #0f766e;
+    --app-accent: #14b8a6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1f2937;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+.app-navbar {
+    background: linear-gradient(120deg, var(--app-navy) 0%, #123c42 55%, var(--app-teal) 100%);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 0.7rem;
+    background: linear-gradient(135deg, #5eead4, #22c55e);
+    color: #052e2b;
+    font-size: 1.1rem;
+}
+
+.app-navbar .nav-link {
+    border-radius: 0.5rem;
+    padding-inline: 0.9rem;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.app-navbar .nav-link:hover,
+.app-navbar .nav-link.active {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.skip-link {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 2000;
+    padding: 0.5rem 0.9rem;
+    background: #fff;
+    border-radius: 0.5rem;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.stat-card,
+.page-icon {
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.09) !important;
+}
+
+.stat-icon,
+.page-icon {
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 auto;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.85rem;
+    font-size: 1.35rem;
+}
+
+.page-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: 1.55rem;
+}
+
+.avatar {
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 auto;
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ccfbf1, #dcfce7);
+    color: #0f766e;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.02em;
+}
+
+.avatar-lg {
+    width: 4.5rem;
+    height: 4.5rem;
+    font-size: 1.4rem;
+}
+
+.profile-banner {
+    height: 0.5rem;
+    background: linear-gradient(90deg, var(--app-teal), var(--app-accent), #22c55e);
+}
+
+.empty-state-icon {
+    display: grid;
+    place-items: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 1rem;
+    background: #f1f5f9;
+    color: #64748b;
+    font-size: 1.8rem;
+}
+
+.table > :not(caption) > * > * {
+    padding-block: 0.9rem;
+}
+
+.table-hover > tbody > tr:hover > * {
+    background-color: #f8fafc;
+}
+
+.breadcrumb {
+    font-size: 0.9rem;
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+    border-color: #d7dee7;
+}
+
+.form-control:focus {
+    border-color: var(--app-accent);
+    box-shadow: 0 0 0 0.2rem rgba(20, 184, 166, 0.18);
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--app-teal);
+    --bs-btn-border-color: var(--app-teal);
+    --bs-btn-hover-bg: #115e59;
+    --bs-btn-hover-border-color: #115e59;
+    --bs-btn-active-bg: #134e4a;
+    --bs-btn-active-border-color: #134e4a;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--app-teal);
+    --bs-btn-border-color: var(--app-teal);
+    --bs-btn-hover-bg: var(--app-teal);
+    --bs-btn-hover-border-color: var(--app-teal);
+    --bs-btn-active-bg: #115e59;
+    --bs-btn-active-border-color: #115e59;
+}
+
+.app-footer {
+    flex-shrink: 0;
+}
+
+@media (max-width: 575.98px) {
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+
+    .avatar {
+        width: 2.2rem;
+        height: 2.2rem;
+        font-size: 0.75rem;
+    }
+}
