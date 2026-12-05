@@ -4,7 +4,7 @@ This document describes how the application and its database were deployed onlin
 
 - **Database:** Aiven for MySQL
 - **Application:** Render (Docker web service)
-- **Source:** GitHub repository connected to Render for automatic deploys
+- **Source:** public GitHub repository added to Render (deploys are triggered from the dashboard)
 
 ---
 
@@ -52,7 +52,7 @@ If the platform already trusts the certificate chain, leave `DB_SSL_CA` empty.
 
 1. Push the repository to GitHub (the `main` branch must contain the Dockerfile).
 2. Sign in to <https://dashboard.render.com>.
-3. Choose **New → Web Service** and connect the GitHub repository.
+3. Choose **New → Web Service**, then select the **Public Git Repository** tab and enter `https://github.com/javionhenry145-ctrl/php-employee-crud` (or connect the repository through the GitHub provider if you have it installed).
 4. Configure the service:
 
    | Setting | Value |
@@ -88,6 +88,8 @@ If the platform already trusts the certificate chain, leave `DB_SSL_CA` empty.
    - A new record can be created.
    - A record can be edited and deleted.
    - Search returns matching rows.
+
+> Services created from the **Public Git Repository** tab do not support automatic deploys. After pushing to `main`, open the service and choose **Manual Deploy → Deploy latest commit** to publish the change. Connecting the repo through a Git provider enables auto-deploy instead.
 
 > Free Render web services sleep after a period of inactivity, so the first request after a pause can take a minute to wake.
 
