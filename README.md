@@ -1,10 +1,13 @@
 # Employee Directory — PHP & MySQL CRUD Application
 
+[![PHP CI](https://github.com/javionhenry145-ctrl/php-employee-crud/actions/workflows/ci.yml/badge.svg)](https://github.com/javionhenry145-ctrl/php-employee-crud/actions/workflows/ci.yml)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/javionhenry145-ctrl/php-employee-crud)
+
 A complete employee management application built with **PHP 8**, **MySQL (PDO)** and **Bootstrap 5**. It demonstrates the full create, read, update and delete lifecycle with server-side validation, prepared statements, CSRF protection and a responsive user interface.
 
 > **Live application:** _added after deployment_
 >
-> **Repository:** _added after publishing_
+> **Repository:** <https://github.com/javionhenry145-ctrl/php-employee-crud>
 
 ---
 
@@ -239,15 +242,16 @@ DB_SSL_VERIFY=true
 
 The project was developed with feature branches and pull requests:
 
-| Branch | Purpose |
-| --- | --- |
-| `main` | Stable, deployable code |
-| `feature/project-setup` | Base project structure and configuration |
-| `feature/crud-refactor` | CRUD refactor with security and validation |
-| `feature/database-export` | Schema, seed data and SQL export |
-| `feature/deployment` | Docker, Render blueprint and deployment docs |
+| Branch | Purpose | Pull request |
+| --- | --- | --- |
+| `main` | Stable, deployable code | — |
+| `feature/project-setup` | Base project structure and configuration | [#1](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/1) |
+| `feature/crud-refactor` | CRUD refactor with security and validation | [#2](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/2) |
+| `feature/database-export` | Schema, seed data and SQL export | [#3](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/3) |
+| `feature/deployment` | Docker, Render blueprint and deployment docs | [#4](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/4) |
+| `ci/github-actions` | PHP lint and validation workflow | [#5](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/5) |
 
-Each feature branch was merged into `main` through a pull request.
+Each feature branch was merged into `main` through a reviewed pull request.
 
 ---
 
