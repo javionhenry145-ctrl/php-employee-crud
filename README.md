@@ -252,6 +252,7 @@ The project was developed with feature branches and pull requests:
 | `ci/github-actions` | PHP lint and validation workflow | [#5](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/5) |
 | `docs/repository-links` | CI badge, repository links and PR index | [#6](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/6) |
 | `docs/live-url` | Record the live Render URL in the README | [#7](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/7) |
+| `docs/deployment-notes` | Clarify the Render deploy method and manual deploys | [#8](https://github.com/javionhenry145-ctrl/php-employee-crud/pull/8) |
 
 Each feature branch was merged into `main` through a reviewed pull request.
 
